@@ -42,6 +42,33 @@ Lets add something more interesting. We are checking if gObj is GameObject. If i
     }
 ```
 
-And if we know if it has member `transform` check if it is fieldm it might be a metod and we don't want that:
+And if we know if it has member `transform` check if it is a field, it might be a metod and we don't want that:
 ```csharp
+    [TestCase("Test case")]
+    public void CreateAssertion()
+    {
+        var gObj = new GameObject();
+        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().End();
+    }
+```
+
+Now we should check if it's type is exactly the same as it should:
+```csharp
+    [TestCase("Test case")]
+    public void CreateAssertion()
+    {
+        var gObj = new GameObject();
+        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector3)).End();
+    }
+```
+
+But we may be allows it to be Vector2 as well. Then user Or() method and add another assertion into it. If any of these assertions will Pass, then test will also pass:
+```csharp
+   [TestCase("Test case")]
+    public void CreateAssertion()
+    {
+        var gObj = new GameObject();
+        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector3)).Or(
+            Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector2)));
+    }
 ```
