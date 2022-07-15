@@ -1,0 +1,2 @@
+This is pretty much straight forward. You should only set a testGroupName value to help you with identify your tests in editor GUI.
+Maybe in the future i will add more features here. According to YAGNI, i will live it as is for now.
