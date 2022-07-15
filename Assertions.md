@@ -41,3 +41,7 @@ Lets add something more interesting. We are checking if gObj is GameObject. If i
         Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").End();
     }
 ```
+
+And if we know if it has member `transform` check if it is fieldm it might be a metod and we don't want that:
+```csharp
+```
