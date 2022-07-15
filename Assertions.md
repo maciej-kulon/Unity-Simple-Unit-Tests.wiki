@@ -62,7 +62,7 @@ Now we should check if it's type is exactly the same as it should:
     }
 ```
 
-But we may be allows it to be Vector2 as well. Then user Or() method and add another assertion into it. If any of these assertions will Pass, then test will also pass:
+But we maybe allows it to be Vector2 as well. Then user Or() method and add another assertion into it. If any of these assertions will Pass, then test will also pass:
 ```csharp
    [TestCase("Test case")]
     public void CreateAssertion()
