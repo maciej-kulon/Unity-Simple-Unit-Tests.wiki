@@ -1,5 +1,3 @@
-# Attributes definitions
-
 `[TestClass(string testGroupName)]`
 Add this attribute to class which will represent one test group.
 
