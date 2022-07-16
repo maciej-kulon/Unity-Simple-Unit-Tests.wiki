@@ -58,7 +58,7 @@ Now we should check if it's type is exactly the same as it should:
     public void CreateAssertion()
     {
         var gObj = new GameObject();
-        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector3)).End();
+        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Transform)).End();
     }
 ```
 
@@ -68,7 +68,7 @@ But we maybe allows it to be Vector2 as well. Then user Or() method and add anot
     public void CreateAssertion()
     {
         var gObj = new GameObject();
-        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector3)).Or(
-            Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector2)));
+        Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Transform)).Or(
+            Assertion.Create(gObj).IsOfType(typeof(GameObject)).HasMember("transform").IsField().OfType(typeof(Vector3)));
     }
 ```
