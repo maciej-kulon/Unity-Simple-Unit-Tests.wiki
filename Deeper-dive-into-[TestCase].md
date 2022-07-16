@@ -1,7 +1,3 @@
-### Here we go.
-
-This is the most complicated part, but if you are familiar with NUnit which is used by Unity Test Framework then it should appear quite easy for you. Test case is an attribute which has some parameters to set to work properly.
-
 The simpliest way to use it does not require nothing more than TestCase name to identify it in GUI. Then usage looks like this:
 
 ```csharp
