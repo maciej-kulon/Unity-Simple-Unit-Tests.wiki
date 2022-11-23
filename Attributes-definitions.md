@@ -7,7 +7,7 @@ With this attribute you can tag a method which will prepare UnityEngine to perfo
 `[BeforeEveryTest]`
 This attribute allows you to set a method which will be called before every particular TestCase in this TestClass.
 
-`[BeforeEveryTest]`
+`[AfterEveryTest]`
 Same as previous one, but it runs after TestCase.
  
 `[TestCleanup]`
