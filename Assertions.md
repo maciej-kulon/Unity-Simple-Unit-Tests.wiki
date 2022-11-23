@@ -21,7 +21,7 @@ If you would like to check if object is of specified type then after creating as
 ```
 
 ### Crucial thing.
-Every assertion has to be completed by using End() method at the end of the chain. Upper example would allways Pass even if the object in fact were not of type `GameObject`. Above is the example with proper ending.
+Every assertion has to be completed by using End() method at the end of the chain. Upper example would always Pass even if the object in fact was not of type `GameObject`. Below is the example with proper ending.
 
 ```csharp
     public void CreateAssertion()
